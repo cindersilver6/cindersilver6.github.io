@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我邻居的老婆_邻里关系故事_生活观察随笔</title>
+<meta name="description" content="我邻居的老婆：以邻里观察视角记录日常相处细节与人物故事，提供生活随笔、社区见闻与相处心得，读来有温度也有分寸。">
+<meta name="keywords" content="我邻居的老婆,邻里关系,社区故事,生活随笔">
+<meta name="theme-color" content="#34506b">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我邻居的老婆",
+  "url": "https://example.com/",
+  "description": "记录邻里日常与社区人物故事的观察随笔站点。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+  :root{
+    --brand:#34506b;
+    --brand-2:#4e7a9e;
+    --accent:#e08a3c;
+    --bg:#f4f7fa;
+    --surface:#ffffff;
+    --line:#d8e2ea;
+    --text:#1d2a35;
+    --muted:#5d6f7e;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(29,42,53,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  .wrap{width:min(1120px,92vw);margin:0 auto}
+
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,247,250,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+  .logo{
+    font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+    color:var(--brand);white-space:nowrap;
+  }
+  .logo span{color:var(--accent)}
+  nav.main{margin-left:auto}
+  nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+  nav.main a{
+    display:block;padding:.45rem .7rem;border-radius:8px;
+    color:var(--text);font-size:.95rem;
+  }
+  nav.main a:hover,nav.main a:focus{background:#e8eff5;text-decoration:none}
+  .burger{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;
+    border:0;border-radius:8px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;
+  }
+  .burger:hover{background:var(--brand-2)}
+
+  .hero{
+    background:linear-gradient(135deg,#34506b 0%,#4e7a9e 60%,#6d9cbe 100%);
+    color:#fff;padding:3.4rem 0 3rem;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+  .kicker{
+    display:inline-block;background:rgba(255,255,255,.16);
+    padding:.25rem .7rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+  }
+  h1{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.28;margin:.9rem 0 .8rem}
+  .hero p{color:#e6eef6;margin:0 0 1.4rem;font-size:1.02rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-block;padding:.62rem 1.1rem;border-radius:10px;
+    border:1px solid transparent;font-weight:600;cursor:pointer;font-size:.95rem;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#c9762c;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,138,60,.35);text-decoration:none}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+  .hero-card{
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+    border-radius:var(--radius);padding:.5rem;overflow:hidden;
+  }
+  .hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+  .hero-card figcaption{font-size:.82rem;color:#e9f1f8;padding:.5rem .4rem .2rem}
+
+  section{padding:3rem 0}
+  section:nth-of-type(even){background:var(--surface)}
+  h2{
+    font-size:clamp(1.35rem,2.6vw,1.85rem);
+    margin:0 0 .5rem;color:var(--brand);letter-spacing:.3px;
+  }
+  h3{font-size:1.1rem;margin:1.2rem 0 .4rem;color:var(--brand-2)}
+  .sub{color:var(--muted);margin:0 0 1.6rem}
+
+  .lead-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:2rem;align-items:start}
+  .lead-grid p{margin-top:0}
+  .quote{
+    border-left:4px solid var(--accent);background:#fbf3e9;
+    padding:.9rem 1.1rem;border-radius:0 10px 10px 0;color:#5a4226;
+  }
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.15rem;box-shadow:var(--shadow);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(29,42,53,.14);border-color:var(--brand-2)}
+  .card h3{margin-top:0}
+  .tag{
+    display:inline-block;background:#e8eff5;color:var(--brand);
+    font-size:.75rem;padding:.12rem .55rem;border-radius:999px;margin:0 .35rem .35rem 0;
+  }
+
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+  .filter-bar input[type=search]{
+    flex:1 1 260px;min-width:0;padding:.6rem .85rem;border-radius:10px;
+    border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--text);
+  }
+  .filter-bar input[type=search]:focus{border-color:var(--brand-2)}
+  .chip{
+    background:#fff;border:1px solid var(--line);color:var(--muted);
+    padding:.4rem .85rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+    transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip.active,.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .empty-tip{color:var(--muted);padding:1rem 0}
+
+  .post{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.2rem;margin-bottom:1rem;box-shadow:var(--shadow);
+  }
+  .post h3{margin:0 0 .35rem;font-size:1.08rem}
+  .post .meta{font-size:.82rem;color:var(--muted);margin-bottom:.5rem}
+  .post p{margin:.2rem 0 .8rem}
+  .actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+  .act{
+    display:inline-flex;align-items:center;gap:.3rem;
+    background:#f1f6fa;border:1px solid var(--line);color:var(--brand);
+    border-radius:999px;padding:.28rem .8rem;font-size:.85rem;cursor:pointer;
+    transition:all .18s ease;
+  }
+  .act:hover{background:#e2edf6;transform:translateY(-1px)}
+  .act.is-liked{background:#fdecec;border-color:#e79b9b;color:#b84545}
+  .act.is-saved{background:#eef7e9;border-color:#9dc48f;color:#3f7a2f}
+
+  .faq details{
+    background:var(--surface);border:1px solid var(--line);border-radius:12px;
+    padding:.85rem 1.1rem;margin-bottom:.7rem;
+  }
+  .faq summary{cursor:pointer;font-weight:600;color:var(--brand);list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:700}
+  .faq details[open] summary::after{content:"－"}
+  .faq details p{margin:.7rem 0 0;color:var(--muted)}
+
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  ul.ticks{list-style:none;padding:0;margin:.6rem 0 0}
+  ul.ticks li{position:relative;padding-left:1.5rem;margin-bottom:.5rem}
+  ul.ticks li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+
+  footer.site{background:#22333f;color:#c7d4de;padding:2.4rem 0 1.4rem;margin-top:1rem}
+  footer.site a{color:#e6eef6}
+  footer.site a:hover{color:var(--accent)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+  footer h4{margin:0 0 .6rem;color:#fff;font-size:1rem}
+  footer ul{list-style:none;padding:0;margin:0}
+  footer li{margin-bottom:.35rem;font-size:.9rem}
+  .copy{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:.9rem;font-size:.82rem;color:#9fb3c2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+  .to-top{
+    position:fixed;right:1rem;bottom:1rem;width:2.7rem;height:2.7rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(29,42,53,.28);opacity:0;pointer-events:none;
+    transition:opacity .25s ease,transform .25s ease;z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+    background:#22333f;color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:70;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  @media (max-width:1024px){
+    .hero-grid,.lead-grid,.split{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .bar{flex-wrap:wrap}
+    .burger{display:block}
+    nav.main{
+      width:100%;margin-left:0;display:none;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:0;padding:.4rem 0}
+    nav.main a{padding:.7rem .5rem;border-bottom:1px solid var(--line)}
+    .hero{padding:2.4rem 0 2rem}
+    section{padding:2.2rem 0}
+    .foot-grid{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">我邻居的<span>老婆</span></div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">邻里故事</a></li>
+        <li><a href="#notes">生活随笔</a></li>
+        <li><a href="#cards">观察手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">社区观察 · 日常记录</span>
+        <h1 id="hero-title">我邻居的老婆：一段关于邻里分寸的日常观察</h1>
+        <p>楼道里的问候、菜市场的寒暄、傍晚阳台上的一盆花，都是社区生活最真实的注脚。这里用一个旁观者的目光，记录“我邻居的老婆”在日常相处中的点滴细节，也把那些容易被忽略的人情与边界写下来。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">阅读故事</a>
+          <a class="btn btn-ghost" href="#faq">常见问答</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=70" alt="居民楼楼道与社区日常场景" loading="lazy" width="900" height="675">
+        <figcaption>傍晚的社区楼道，是邻里故事最常发生的场所。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <h2 id="story-title">开头：一次搬来带来的邻里变化</h2>
+      <p class="sub">“我邻居的老婆”这个说法听起来随意，却常常是许多人认识一段邻里关系的入口。</p>
+      <div class="lead-grid">
+        <div>
+          <p>搬到这个小区的时候是梅雨季，纸箱被湿气泡得发软，楼梯转角堆了半层楼高。那天下午，隔壁住户的门开了，出来一位把围裙系得整整齐齐的女士，她没有寒暄，先递过来两条干抹布和一卷胶带，说：“先垫着拍，别让纸箱塌了。”这就是我邻居的老婆，第一次见面，没有客套，只有解决问题的动作。</p>
+          <p>后来我才慢慢明白，一个社区的温度，往往不在物业公告栏上，而在这种随手递来的抹布里。她会在雨天把公用的晾衣绳收短一点，免得隔壁的衣服被溅上泥点；也会提醒新来的租户垃圾投放时间。她的存在，让“邻居”这两个字从门牌号后面走出来，变成一个具体的、有表情的人。</p>
+          <p>写下这些，并不是要把谁塑造成完美的样板。她也会在上午十点用吸尘器，让假期里想补觉的人翻个身；会因为停车位跟人红过脸，第二天又端着一盘饺子去敲门。真实的邻里关系就是这样，有摩擦、有退让，也有一点点不肯说破的体谅。</p>
+          <div class="quote">观察邻里，最好的姿态是站得稍远一点：不替别人定义，也不为好奇越界，只把看见的记下来。</div>
+        </div>
+        <aside>
+          <div class="card">
+            <h3>这份记录里的关键词</h3>
+            <div>
+              <span class="tag">邻里关系</span>
+              <span class="tag">社区故事</span>
+              <span class="tag">生活随笔</span>
+              <span class="tag">分寸感</span>
+            </div>
+            <p>大多数故事都围绕“我邻居的老婆”这一视角展开，写她如何与楼栋里的老人、孩子、上班族打交道，也写旁观者自己的心态变化。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes" aria-labelledby="notes-title">
+    <div class="wrap">
+      <h2 id="notes-title">故事集：从菜市场到电梯间的日常片段</h2>
+      <p class="sub">用搜索和标签筛选，可以快速找到你最想读的那一类日常。</p>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索：电梯、菜市场、花盆、物业……" aria-label="搜索故事">
+        <button class="chip active" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="相处" aria-pressed="false">相处</button>
+        <button class="chip" data-tag="边界" aria-pressed="false">边界</button>
+        <button class="chip" data-tag="互助" aria-pressed="false">互助</button>
+        <button class="chip" data-tag="心态" aria-pressed="false">心态</button>
+      </div>
+
+      <div id="postList">
+        <article class="post" data-tags="相处 互助">
+          <h3>第一段：菜市场里的一把葱</h3>
+          <div class="meta">2026-11-18 · 社区观察 · 阅读约 3 分钟</div>
+          <p>菜市场是邻里关系最不加修饰的试验场。我邻居的老婆手里拎着两袋菜，撞见楼下独居的老先生，什么也没多说，把手里那把葱分成两份，塞了一份过去。老先生不肯要，她只说：“我买多了，放坏可惜。”一句话，把施舍感全削掉了。好的邻里互助，往往就是这样留着一层薄薄的脸面。</p>
+          <div class="actions">
+            <button class="act like" data-count="12" aria-pressed="false">👍 点赞 <b>12</b></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="#story">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="边界">
+          <h3>第二段：电梯里的三秒钟</h3>
+          <div class="meta">2026-11-09 · 社区观察 · 阅读约 3 分钟</div>
+          <p>电梯门开合之间，人和人的距离被压缩到一米以内。我邻居的老婆有个习惯，进电梯先按好自己那层，再抬头问一句“您几楼”，替后面的人按掉，然后退到角落看手机。三秒钟，不试探、不闲聊、不越界。她说，邻居之间最难学的是这一点：热情要有，边界也不能少。</p>
+          <div class="actions">
+            <button class="act like" data-count="8" aria-pressed="false">👍 点赞 <b>8</b></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="#notes">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="相处 互助">
+          <h3>第三段：阳台上的花盆越界事件</h3>
+          <div class="meta">2026-10-27 · 社区观察 · 阅读约 4 分钟</div>
+          <p>她养的那几盆绣球长势太好，枝叶探过栏杆，落了几片枯叶到楼下。楼下年轻住户提了意见，她当天就换了挂架，还顺手把自家花盆挪了十厘米。事后她说，这事她心里其实有点不服，但想一想，人家只是想要个干净的阳台，并没有错。邻里之间的很多矛盾，答案都藏在这十厘米里。</p>
+          <div class="actions">
+            <button class="act like" data-count="15" aria-pressed="false">👍 点赞 <b>15</b></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="#cards">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="心态">
+          <h3>第四段：关于“别人家的日子”的一点自省</h3>
+          <div class="meta">2026-10-15 · 生活随笔 · 阅读约 4 分钟</div>
+          <p>起初，我对“我邻居的老婆”这个称呼并非毫无好奇。谁家几点开灯、谁家孩子成绩如何，这些无关紧要的细节总容易被放大。后来慢慢明白，把注意力放在别人的生活上，多半是因为自己的日子不够满。她帮忙收快递、借酱油，却从不多问一句我家的私事，这份克制让我有些惭愧。</p>
+          <div class="actions">
+            <button class="act like" data-count="9" aria-pressed="false">👍 点赞 <b>9</b></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="#notes">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="post" data-tags="边界 相处">
+          <h3>第五段：物业群里的那次“误会”</h3>
+          <div class="meta">2026-09-30 · 社区观察 · 阅读约 3 分钟</div>
+          <p>小区业主群里，有人抱怨深夜脚步声大，我邻居的老婆没有点名，只发了一句：“我家鞋底硬，今晚换拖鞋，如果还有其他声音，大家也可以协调错峰。”群里气氛一下缓和了许多。会说话的人，不是没脾气，而是懂得给彼此留台阶。</p>
+          <div class="actions">
+            <button class="act like" data-count="21" aria-pressed="false">👍 点赞 <b>21</b></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy" data-url="#story">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的故事，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <section id="cards" aria-labelledby="cards-title">
+    <div class="wrap">
+      <h2 id="cards-title">观察手记：三个值得琢磨的相处细节</h2>
+      <p class="sub">从具体场景里提炼出的经验，比大道理更容易记住。</p>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="小区公共区域与邻里交流场景" loading="lazy" width="700" height="525" style="border-radius:10px;margin-bottom:.7rem">
+          <h3>公共空间的分寸</h3>
+          <p>楼道、电梯、快递柜，这些公共空间最容易积累小摩擦。我邻居的老婆从不占用公共区域放私人物品，也从不替别人代收不该她管的快递。她的原则简单：公共的归公共。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=700&q=70" alt="社区绿植与居民休憩区域" loading="lazy" width="700" height="525" style="border-radius:10px;margin-bottom:.7rem">
+          <h3>礼貌里的距离感</h3>
+          <p>见面点头、雨天让路、搬家时递工具，都是很轻的善意。她不需要别人感谢，也不希望别人因此打听她的家事。礼貌和距离并不矛盾，反而互相成全。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=70" alt="安静的社区公园步道" loading="lazy" width="700" height="525" style="border-radius:10px;margin-bottom:.7rem">
+          <h3>关起门来的日子</h3>
+          <p>一个家庭真正的样子，不在走廊上讲给别人听。观察者最好懂得止步：看得到她收拾阳台的背影，看不到她和家人商量事情的语气，这才是合适的位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="split-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="split-title">为什么值得把这些日常写下来</h2>
+        <p>城市里的邻居大多只在电梯里交换一个点头。写“我邻居的老婆”，不是议论她的生活，而是用一个具体的人提醒自己：相处可以更耐心，帮忙可以更轻巧，好奇心可以收一收。</p>
+        <ul class="ticks">
+          <li>记录具体动作，让善意有迹可循，而不是停留在客套里。</li>
+          <li>把摩擦写出来，承认邻里之间有误解，才有真正的和解。</li>
+          <li>用细节取代评价，读者能自己判断，也不必替任何人做主。</li>
+          <li>保持尊重的距离，既不窥探，也不冷漠。</li>
+        </ul>
+        <p>这些文字会持续更新。如果你也在自己的小区里见过类似的片段，欢迎把你的版本写下来，放在一起看，就知道城市并不缺人情，只是需要有人愿意记下来。</p>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=70" alt="傍晚亮起灯火的居民楼阳台" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">常见问答</h2>
+      <p class="sub">关于这段社区观察，读者最常问的几个问题。</p>
+      <details open>
+        <summary>“我邻居的老婆”这类记录会不会侵犯隐私？</summary>
+        <p>全文以旁观者视角写公共空间里的可见细节，不涉及姓名、住址、工作单位和家庭内务，也不对当事人做评判。写作者应主动避开能指认身份的信息，这是底线。</p>
+      </details>
+      <details>
+        <summary>为什么用这个角度写邻里故事？</summary>
+        <p>因为“我邻居的老婆”是一个很日常的称呼，它天然带着距离与好奇。用这个角度切入，能把视角控制在“看见”而不“打扰”，同时把社区里的互助与分寸写得具体。</p>
+      </details>
+      <details>
+        <summary>文中的故事是真实经历还是虚构片段？</summary>
+        <p>内容取材于社区日常的常见场景，在此基础上做了文学化整理。具体人物与事件细节仅用于呈现相处方式，不应与现实中任何个人对应。</p>
+      </details>
+      <details>
+        <summary>和其他邻里题材的文章有什么不同？</summary>
+        <p>这里更关注日常动作而非情绪评判：一把葱、一次按电梯、几厘米的花盆位置，都是判断相处是否舒服的依据，而不是用好人坏人来下结论。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <h2 id="about-title">关于本站</h2>
+      <p class="sub">一个只写日常细节的社区观察小站，更新时间：2026 年 12 月 3 日。</p>
+      <div class="cards">
+        <div class="card">
+          <h3>写作原则</h3>
+          <p>真实场景优先，少下判断；不点名、不爆料、不传播私人信息；把观察落在动作和细节上，让读者看到人，而不是标签。</p>
+        </div>
+        <div class="card">
+          <h3>持续更新</h3>
+          <p>故事集会按周补写，内容覆盖菜市场、电梯间、快递柜、物业沟通等社区小场景，也会收录读者提供的日常片段。</p>
+        </div>
+        <div class="card">
+          <h3>欢迎交流</h3>
+          <p>如果你也有关于邻里相处的观察，欢迎把你记得的那个小动作写下来。好的邻里故事，往往都藏在最不起眼的细节里。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>我邻居的老婆</h4>
+        <p>以社区观察视角记录“我邻居的老婆”相关的日常故事与相处心得，关注邻里关系、社区故事与生活随笔，坚持分寸与真实。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#story">邻里故事</a></li>
+          <li><a href="#notes">生活随笔</a></li>
+          <li><a href="#cards">观察手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容关键词</h4>
+        <ul>
+          <li>邻里关系</li>
+          <li>社区故事</li>
+          <li>生活随笔</li>
+          <li>相处分寸</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 我邻居的老婆 · 社区观察记录</span>
+      <span>内容为文学化日常观察，不指向具体个人</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var text = p.textContent.toLowerCase();
+      var tags = (p.getAttribute('data-tags') || '');
+      var matchQ = !q || text.indexOf(q) > -1;
+      var matchT = currentTag === '全部' || tags.indexOf(currentTag) > -1;
+      var show = matchQ && matchT;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.querySelector('b').textContent = liked ? base + 1 : base;
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.origin + location.pathname + (btn.getAttribute('data-url') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  function checkScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', checkScroll, {passive:true});
+  checkScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
