@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精12区_国精12区官网_国精12区精品站</title>
+<meta name="description" content="国精12区官方网站，源于国精12区的日常美学，以源头甄选与一物一码溯源，为茶饮、文房与家庭场景提供可信赖的精品与自营门店体验。">
+<meta name="keywords" content="国精12区,国精12区官网,国精12区精品,国精12区门店">
+<meta name="author" content="国精12区">
+<link rel="canonical" href="https://www.guojing12qu.example/">
+<meta property="og:title" content="国精12区_国精12区官网_国精12区精品站">
+<meta property="og:description" content="国精12区官方网站，源于国精12区的日常美学，以源头甄选与一物一码溯源，为茶饮、文房与家庭场景提供可信赖的精品与自营门店体验。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e5b4f'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%23f2f7f4' font-family='serif'%3E国%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --primary:#1e5b4f;
+    --primary-600:#17493f;
+    --primary-100:#dff0e9;
+    --accent:#c2703a;
+    --accent-soft:#f6e6da;
+    --ink:#1b2422;
+    --ink-soft:#44514e;
+    --line:#d7e2de;
+    --surface:#ffffff;
+    --surface-2:#f4f8f6;
+    --radius:16px;
+    --shadow:0 12px 32px rgba(23,73,63,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--surface);
+    line-height:1.75;
+    font-size:clamp(.95rem,.92rem + .25vw,1.06rem);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--primary-600);text-decoration:none}
+  a:hover{text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  ::selection{background:var(--primary-100);color:var(--primary-600)}
+  .wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:.6rem;font-family:"Noto Serif SC",serif;font-weight:700;font-size:1.22rem;letter-spacing:.06em;color:var(--primary-600)}
+  .brand:hover{text-decoration:none}
+  .brand-mark{width:38px;height:38px;border-radius:11px;background:var(--primary);color:#f2f7f4;display:grid;place-items:center;font-size:1.05rem;font-family:"Noto Serif SC",serif;flex:0 0 auto}
+  .brand-sub{font-family:inherit;font-size:.68rem;letter-spacing:.16em;color:var(--ink-soft);font-weight:500;display:block;line-height:1.2}
+  .nav-toggle{margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;background:var(--primary-100);color:var(--primary-600);border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;font-family:inherit}
+  .nav-toggle:hover{background:#d2e9e0}
+  .main-nav{display:none;width:100%;border-top:1px solid var(--line);padding-top:.6rem}
+  .main-nav.open{display:block}
+  .main-nav ul{list-style:none;margin:0;padding:0;display:grid;gap:.25rem}
+  .main-nav a{display:block;padding:.55rem .7rem;border-radius:10px;color:var(--ink);font-weight:500}
+  .main-nav a:hover{background:var(--surface-2);text-decoration:none;color:var(--primary-600)}
+  .header-search{margin-left:auto;display:none}
+  .search-box{display:flex;align-items:center;gap:.4rem;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:.3rem .35rem .3rem .9rem}
+  .search-box input{border:0;background:transparent;font-family:inherit;font-size:.9rem;color:var(--ink);width:11rem;padding:.25rem 0}
+  .search-box input:focus{outline:none}
+  .search-box button{border:0;border-radius:999px;background:var(--primary);color:#f2f7f4;padding:.35rem .85rem;font-size:.82rem;cursor:pointer;font-family:inherit}
+  .search-box button:hover{background:var(--primary-600)}
+  .header-cta{margin-left:auto;display:none;background:var(--accent);color:#fff;border-radius:999px;padding:.45rem 1.05rem;font-size:.88rem;font-weight:600;border:0;cursor:pointer;font-family:inherit}
+  .header-cta:hover{background:#a95b29;text-decoration:none}
+
+  /* Hero */
+  .hero{background:linear-gradient(160deg,#eaf4f0 0%,#f7fbf9 55%,#eef5f2 100%);border-bottom:1px solid var(--line);overflow:hidden}
+  .hero-grid{display:grid;gap:2rem;padding:2.6rem 0 2.4rem;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.14em;color:var(--primary-600);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;margin:0 0 1rem}
+  .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  h1{font-family:"Noto Serif SC",serif;font-size:clamp(1.85rem,1.2rem + 3vw,3.1rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;color:var(--primary-600)}
+  .hero p.lead{font-size:clamp(1rem,.95rem + .3vw,1.14rem);color:var(--ink-soft);margin:0 0 1.5rem;max-width:40em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+  .btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.68rem 1.4rem;font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;font-family:inherit;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+  .btn-primary{background:var(--primary);color:#f2f7f4}
+  .btn-primary:hover{background:var(--primary-600);text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+  .btn-ghost{background:#fff;color:var(--primary-600);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--primary-100);text-decoration:none;transform:translateY(-2px)}
+  .hero-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem}
+  .stat b{display:block;font-family:"Noto Serif SC",serif;font-size:1.5rem;color:var(--primary);line-height:1.2}
+  .stat span{font-size:.78rem;color:var(--ink-soft)}
+  .hero-visual{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+  .hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-visual figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .95rem .85rem;font-size:.8rem;color:#fff;background:linear-gradient(transparent,rgba(14,42,36,.82))}
+
+  /* Sections */
+  section{padding:3.2rem 0}
+  .section-head{margin-bottom:1.8rem;max-width:46em}
+  .section-tag{font-size:.74rem;letter-spacing:.16em;color:var(--accent);font-weight:700;margin:0 0 .4rem;text-transform:uppercase}
+  h2{font-family:"Noto Serif SC",serif;font-size:clamp(1.45rem,1.15rem + 1.4vw,2.05rem);line-height:1.3;margin:0 0 .6rem;color:var(--primary-600);letter-spacing:.01em}
+  h3{font-family:"Noto Serif SC",serif;font-size:1.12rem;margin:0 0 .45rem;color:var(--ink)}
+  .section-head p{color:var(--ink-soft);margin:0}
+  .alt{background:var(--surface-2)}
+
+  /* Product / filter */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1.05rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .18s ease}
+  .chip:hover{border-color:var(--primary);color:var(--primary-600)}
+  .chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#f2f7f4;font-weight:600}
+  .grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfd8d0}
+  .card-media{position:relative;background:var(--surface-2)}
+  .card-media img{aspect-ratio:16/11;object-fit:cover;width:100%}
+  .badge{position:absolute;top:.7rem;left:.7rem;background:rgba(30,91,79,.9);color:#f2f7f4;font-size:.72rem;padding:.22rem .65rem;border-radius:999px;letter-spacing:.04em}
+  .card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card-meta{font-size:.76rem;color:var(--accent);font-weight:600;letter-spacing:.06em;margin:0}
+  .card-body p{font-size:.9rem;color:var(--ink-soft);margin:0}
+  .card-actions{display:flex;align-items:center;gap:.55rem;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+  .act{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .18s ease}
+  .act:hover{border-color:var(--primary);color:var(--primary-600);background:var(--primary-100)}
+  .act.on{background:var(--accent-soft);border-color:var(--accent);color:#8d4a1c;font-weight:600}
+  .act.fav.on{background:#fdeee2}
+  .price{margin-left:auto;font-family:"Noto Serif SC",serif;color:var(--primary-600);font-weight:700;font-size:1rem}
+  .empty{padding:2rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+  /* Story */
+  .story-grid{display:grid;gap:1.6rem}
+  .story-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .story-figure img{aspect-ratio:3/4;object-fit:cover;width:100%}
+  .story-text h3{margin-top:1.1rem}
+  .story-text p{color:var(--ink-soft);margin:.3rem 0 0}
+  .timeline{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.9rem}
+  .timeline li{position:relative;padding-left:1.5rem;font-size:.93rem;color:var(--ink-soft)}
+  .timeline li::before{content:"";position:absolute;left:0;top:.62rem;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+  .timeline b{color:var(--primary-600);font-family:"Noto Serif SC",serif;margin-right:.4rem}
+
+  /* Features */
+  .feature-grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+  .feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;transition:transform .2s ease,box-shadow .2s ease}
+  .feature:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .feature .ico{width:44px;height:44px;border-radius:12px;background:var(--primary-100);color:var(--primary-600);display:grid;place-items:center;font-size:1.2rem;margin-bottom:.8rem}
+  .feature p{color:var(--ink-soft);font-size:.92rem;margin:.35rem 0 0}
+
+  /* News / insights */
+  .news-list{display:grid;gap:1rem}
+  .news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;display:grid;gap:.4rem}
+  .news .date{font-size:.76rem;letter-spacing:.08em;color:var(--accent);font-weight:600}
+  .news p{color:var(--ink-soft);font-size:.92rem;margin:0}
+  .news-foot{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;padding-top:.5rem}
+  .link-btn{background:none;border:0;padding:0;color:var(--primary-600);font-family:inherit;font-size:.85rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  .link-btn:hover{color:var(--accent)}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:56rem}
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden}
+  .faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:none;border:0;padding:1rem 1.1rem;font-family:inherit;font-size:.98rem;font-weight:600;color:var(--ink);text-align:left;cursor:pointer}
+  .faq-q:hover{background:var(--surface-2);color:var(--primary-600)}
+  .faq-q .sign{font-size:1.2rem;color:var(--primary);flex:0 0 auto;transition:transform .2s ease}
+  .faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+  .faq-a{padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.92rem;display:none}
+  .faq-a.show{display:block}
+
+  /* Stores */
+  .store-grid{display:grid;gap:1.1rem}
+  .store{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem}
+  .store img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:.85rem}
+  .store ul{list-style:none;margin:.5rem 0 0;padding:0;font-size:.88rem;color:var(--ink-soft);display:grid;gap:.25rem}
+  .store li b{color:var(--primary-600);font-weight:600}
+
+  /* Join / CTA */
+  .cta-band{background:linear-gradient(135deg,var(--primary) 0%,#276a5c 60%,#2f7a6a 100%);color:#eaf4f0;border-radius:22px;padding:2.2rem 1.6rem;display:grid;gap:1.4rem;text-align:center;box-shadow:var(--shadow)}
+  .cta-band h2{color:#f2f7f4;margin-bottom:.5rem}
+  .cta-band p{margin:0 auto;max-width:44em;color:#d5e8e1}
+  .cta-band .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#f2f7f4}
+  .cta-band .btn-ghost:hover{background:rgba(255,255,255,.22)}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+  .cta-band .btn-primary{background:var(--accent)}
+  .cta-band .btn-primary:hover{background:#a95b29}
+
+  /* Footer */
+  .site-footer{background:#12332d;color:#c8dbd5;padding:2.6rem 0 1.4rem;margin-top:2rem}
+  .footer-grid{display:grid;gap:1.6rem}
+  .site-footer h3{color:#f2f7f4;font-size:1rem;margin-bottom:.7rem}
+  .site-footer p,.site-footer li{font-size:.86rem;color:#a9c3bc;line-height:1.8}
+  .site-footer ul{list-style:none;margin:0;padding:0}
+  .site-footer a{color:#c8dbd5}
+  .site-footer a:hover{color:#fff}
+  .footer-brand{display:flex;align-items:center;gap:.6rem;font-family:"Noto Serif SC",serif;font-size:1.15rem;color:#f2f7f4;margin-bottom:.6rem}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8fada6}
+
+  /* Utilities */
+  .top-btn{position:fixed;right:1rem;bottom:1rem;z-index:70;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--primary-600);font-size:1rem;cursor:pointer;box-shadow:var(--shadow);display:none;place-items:center}
+  .top-btn.show{display:grid}
+  .top-btn:hover{background:var(--primary-100)}
+  .toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);background:#12332d;color:#eaf4f0;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.22)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* Media queries */
+  @media (min-width:640px){
+    .hero-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .store-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .cta-band{padding:2.6rem 2.2rem}
+  }
+  @media (min-width:768px){
+    .main-nav{display:block;width:auto;border-top:0;padding-top:0;margin-left:1.2rem}
+    .main-nav ul{display:flex;gap:.15rem}
+    .main-nav a{padding:.45rem .75rem;font-size:.92rem}
+    .nav-toggle{display:none}
+    .header-cta{display:inline-flex;align-items:center}
+    .hero-grid{grid-template-columns:1.05fr .95fr;padding:3.4rem 0 3rem}
+    .story-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:start}
+    .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+    section{padding:4rem 0}
+  }
+  @media (min-width:1024px){
+    .header-search{display:block;margin-left:auto}
+    .header-cta{margin-left:.8rem}
+    .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .feature-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .store-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .news-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .hero-grid{gap:3rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"国精12区",
+  "alternateName":"国精12区官网",
+  "url":"https://www.guojing12qu.example/",
+  "description":"国精12区官方网站，以源头甄选、一物一码溯源与自营门店体验，提供茶饮、文房与家庭日用精品。",
+  "foundingDate":"2016",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"杭州","addressRegion":"浙江省"},
+  "contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+86-400-012-1200","availableLanguage":"zh-CN"},
+  "sameAs":["https://www.guojing12qu.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国精12区",
+  "url":"https://www.guojing12qu.example/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guojing12qu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="sr-only" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">国</span>
+      <span>国精12区<span class="brand-sub">GUOJING · 12 QU</span></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true">☰</span> 导航
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌</a></li>
+        <li><a href="#series">精选系列</a></li>
+        <li><a href="#story">工艺溯源</a></li>
+        <li><a href="#standards">甄选标准</a></li>
+        <li><a href="#journal">品牌手记</a></li>
+        <li><a href="#stores">线下门店</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-search">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <label class="sr-only" for="q">搜索国精12区精选内容</label>
+        <input id="q" name="q" type="search" placeholder="搜索茶饮、文房、器物…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+
+    <button class="header-cta" id="joinBtn">会员入口</button>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">国精12区 · 日常精品生活台</p>
+        <h1 id="heroTitle">国精12区：把值得的东西，放到生活手边</h1>
+        <p class="lead">国精12区是一个以“源头可查、手感可用、日常可久”为原则的精品集合品牌。我们把来自十二个产地片区的茶饮、文房与厨房器物，整理成清晰易选的系列，每一件都带独立溯源编号，线下门店可看、可触、可试。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览本季精选</a>
+          <a class="btn btn-ghost" href="#story">了解溯源方法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12</b><span>产地片区直采</span></div>
+          <div class="stat"><b>480+</b><span>在售SKU可溯源</span></div>
+          <div class="stat"><b>26</b><span>自营门店与体验点</span></div>
+          <div class="stat"><b>9.4</b><span>会员复购满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" alt="国精12区门店内的茶饮与器物陈列，暖光下的木质货架与手冲器具" width="1200" height="900" loading="eager" decoding="async">
+        <figcaption>国精12区杭州湖滨体验店 · 器物与茶饮同台陈列</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="reveal" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">Brand</p>
+        <h2 id="aboutTitle">为什么是“国精12区”这个名字</h2>
+        <p>“国精”指向中国制造的精致度，“12区”来自我们长期合作的十二个产地片区。名字不是装饰，它是一份工作方法：任何进入国精12区的东西，都要回到其中一个片区，找到负责它的人。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>片区制选品</h3>
+          <p>每个片区配备常驻买手，按季节而不是按库存下单。明前茶、秋收谷物、冬储陶器，各有自己的时间表。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>一物一码</h3>
+          <p>包装上的编码可回溯到批次、产地、检验记录与入库日期，门店小票与线上订单共享同一套信息。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⌕</div>
+          <h3>先试再买</h3>
+          <p>茶饮提供小样试泡，文房与厨房器物提供试用台。国精12区更愿意把选择权交给手感和气味。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✉</div>
+          <h3>长期可维护</h3>
+          <p>器物类商品提供配件与修补指引，一只杯子的杯盖、一个壶的滤网，都能在门店单独补齐。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" class="alt" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">Collections</p>
+        <h2 id="seriesTitle">国精12区本季精选系列</h2>
+        <p>按使用场景分成茶饮、文房、厨房与家居四组。点选标签可快速筛选，加入收藏后本页会记住你的选择。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="系列标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="tea" aria-pressed="false">茶饮</button>
+        <button class="chip" data-filter="study" aria-pressed="false">文房</button>
+        <button class="chip" data-filter="kitchen" aria-pressed="false">厨房</button>
+        <button class="chip" data-filter="home" aria-pressed="false">家居</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="tea" data-name="十二片区拼配乌龙">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=80" alt="国精12区十二片区拼配乌龙茶叶与白瓷茶则在木桌上" width="800" height="550" loading="lazy" decoding="async">
+            <span class="badge">本季主推</span>
+          </div>
+          <div class="card-body">
+            <p class="card-meta">茶饮 · 国精12区特调</p>
+            <h3>十二片区拼配乌龙</h3>
+            <p>取三个片区的中火乌龙做骨架，用高香片区提尾韵，入口有焙火香但不压舌，适合办公室冷泡与盖碗热泡两种喝法。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="128" aria-pressed="false">♡ <span>128</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥168</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="tea" data-name="明前白毫小罐茶">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=800&q=80" alt="国精12区明前白毫小罐茶，六只铝罐整齐排列在浅色桌面" width="800" height="550" loading="lazy" decoding="async">
+            <span class="badge">限量</span>
+          </div>
+          <div class="card-body">
+            <p class="card-meta">茶饮 · 春季限定</p>
+            <h3>明前白毫小罐茶</h3>
+            <p>六罐一组，每罐对应一个采摘日。芽头肥壮、汤色浅黄明亮，花香在第二泡才完整展开，适合送给刚开始喝茶的朋友。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="96" aria-pressed="false">♡ <span>96</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥298</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-name="青瓷笔搁与镇纸组">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="国精12区文房青瓷笔搁与镇纸，放在摊开的笔记本旁" width="800" height="550" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">文房 · 青瓷工坊</p>
+            <h3>青瓷笔搁与镇纸组</h3>
+            <p>笔搁为一山一洗造型，镇纸压手而不生硬。青瓷釉面有细小开片，是烧成时留下的自然纹理，每件开片走向都不重复。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="64" aria-pressed="false">♡ <span>64</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥236</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-name="竹影信笺礼盒">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80" alt="国精12区竹影信笺礼盒内含牛皮纸信封与钢笔" width="800" height="550" loading="lazy" decoding="async">
+            <span class="badge">礼赠之选</span>
+          </div>
+          <div class="card-body">
+            <p class="card-meta">文房 · 纸品系列</p>
+            <h3>竹影信笺礼盒</h3>
+            <p>70克棉浆纸，笔尖走过不洇墨。内含八张信笺、四只信封与一枚火漆章，是国精12区门店里被问得最多的一件礼物。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="88" aria-pressed="false">♡ <span>88</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥129</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kitchen" data-name="手作粗陶炖锅">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80" alt="国精12区手作粗陶炖锅置于灶台，锅内是当季蔬菜汤" width="800" height="550" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">厨房 · 陶土系列</p>
+            <h3>手作粗陶炖锅</h3>
+            <p>厚壁蓄热，小火就够用。锅口略收，慢炖时水分不易跑掉。可直接上桌，端在餐桌中央也不显笨重。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="152" aria-pressed="false">♡ <span>152</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥389</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kitchen" data-name="碳榉分餐砧板">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" alt="国精12区碳榉分餐砧板，切好的当季蔬果铺在木纹上" width="800" height="550" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">厨房 · 木作系列</p>
+            <h3>碳榉分餐砧板</h3>
+            <p>两面分别处理生食与熟食，边缘做了浅槽防止汁水外流。榉木本身密度高，日常擦洗后用油养一次即可恢复光泽。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="73" aria-pressed="false">♡ <span>73</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥199</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-name="亚麻光影桌旗">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1616627561839-074385245ff6?auto=format&fit=crop&w=800&q=80" alt="国精12区亚麻光影桌旗铺在长餐桌上，配两只陶杯" width="800" height="550" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <p class="card-meta">家居 · 织物系列</p>
+            <h3>亚麻光影桌旗</h3>
+            <p>纯亚麻水洗后保留自然褶皱，不必熨平。晨光透进来时能看到纤维的疏密变化，是国精12区家居线里最轻的一件。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="58" aria-pressed="false">♡ <span>58</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥149</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-name="无烟香氛木盒">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1602874801006-e26b6a12b0d4?auto=format&fit=crop&w=800&q=80" alt="国精12区无烟香氛木盒，盒内线香与黄铜香插" width="800" height="550" loading="lazy" decoding="async">
+            <span class="badge">新品</span>
+          </div>
+          <div class="card-body">
+            <p class="card-meta">家居 · 香氛系列</p>
+            <h3>无烟香氛木盒</h3>
+            <p>以柏木与干橘皮为主调，燃烧后端的是干燥的木头味，不是甜腻花香。配黄铜香插，桌面留下一点小小的仪式感。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="41" aria-pressed="false">♡ <span>41</span></button>
+              <button class="act fav" aria-pressed="false">☆ 收藏</button>
+              <span class="price">¥118</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState" hidden>没有找到匹配的系列，换一个标签试试。</p>
+    </div>
+  </section>
+
+  <section id="story" class="reveal" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">Traceability</p>
+        <h2 id="storyTitle">从产地到手上的十二道记录</h2>
+        <p>国精12区的溯源不是一句口号，而是一张随货走的记录表。它从采摘、初制、检验一路写到入库和上架，最后收在一个编码里。</p>
+      </div>
+
+      <div class="story-grid">
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="国精12区合作产地清晨的茶山，雾气覆盖在山脊与梯田之间" width="800" height="1067" loading="lazy" decoding="async">
+        </figure>
+        <div class="story-text">
+          <p>在武夷的片区，我们每年春天都要先去一趟山里。买手会记录采摘当天的天气、露水情况，以及初制师傅的手感判断，再把这些信息连同批号一起传回总部。很多细节在成品上看不出来，但它决定了这一批茶在第三泡之后还剩下多少层次。</p>
+          <p>文房与厨房器物走的是另一条路。它们要经过三次抽检：烧成后的器型、装水后的密封性，以及连续使用一周后的手感变化。国精12区坚持让器物经历真实使用再上架，因为釉面在高温锅里和日常擦洗后的表现，和陈列台上完全是两回事。</p>
+          <ul class="timeline">
+            <li><b>产地确认</b>与片区合作人当面确认采收、加工与包装方式，记录合作年份。</li>
+            <li><b>批次编码</b>每一批次生成唯一编号，从包装内侧到入库单保持一致。</li>
+            <li><b>三道检验</b>外观、功能、使用测试全部通过，才允许进入门店与线上库存。</li>
+            <li><b>门店试售</b>小批量先入体验店，收集顾客关于气味、重量、续航的真实反馈。</li>
+            <li><b>长期回访</b>售出六个月后回访使用状况，把问题写回下一批次的改进清单。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="standards" class="alt reveal" aria-labelledby="standardsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">Standards</p>
+        <h2 id="standardsTitle">国精12区的四项甄选标准</h2>
+        <p>标准写得越具体，选择越轻松。这四条被印在国精12区每个片区的工作手册首页，新同事入职第一周就要背下来。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">①</div>
+          <h3>来路可讲清</h3>
+          <p>能说出谁做的、在哪儿做的、什么时候做的。讲不清来源的东西，不管多好看都不进入选品清单。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">②</div>
+          <h3>用得久</h3>
+          <p>我们更看重第二年的状态，而不是第一天到手的样子。茶要耐泡，器物要经得起洗、晒与搬动。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">③</div>
+          <h3>价格说得通</h3>
+          <p>把成本结构写清楚：原料、工艺、检验与运输，各有占比。合理利润之外的部分，不转嫁给消费者。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">④</div>
+          <h3>可以慢慢买</h3>
+          <p>不做紧俏式催促。缺货就写缺货，等到下一季再上。国精12区相信复购来自信任，而不是倒计时。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" class="reveal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">Journal</p>
+        <h2 id="journalTitle">品牌手记与近期动态</h2>
+        <p>来自国精12区买手、门店同事与试用会员的片段记录，关于茶、器物和日常使用的具体观察。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <p class="date">2026年11月28日</p>
+          <h3>冬季焙火乌龙入库，提前一个月开始测样</h3>
+          <p>今年福建片区的焙火节奏偏慢，为的是让火味退得干净。国精12区买手在入库前做了十二轮冷泡测试，确认冷热喝法都能站得住，才把批号放出门店。</p>
+          <div class="news-foot">
+            <button class="link-btn" data-share="冬季焙火乌龙入库手记">复制链接</button>
+            <button class="link-btn" data-share="冬季焙火乌龙入库手记" data-share-mode="tip">分享给朋友</button>
+          </div>
+        </article>
+        <article class="news">
+          <p class="date">2026年11月12日</p>
+          <h3>湖滨体验店的器物试用台，迎来了第 5000 位客人</h3>
+          <p>试用台上常驻的物件有六件：两只杯、一把壶、一块砧板、一只香插。国精12区让它们接受真实的手感检验，磨损本身就是最有说服力的记录。</p>
+          <div class="news-foot">
+            <button class="link-btn" data-share="湖滨体验店器物试用台手记">复制链接</button>
+            <button class="link-btn" data-share="湖滨体验店器物试用台手记" data-share-mode="tip">分享给朋友</button>
+          </div>
+        </article>
+        <article class="news">
+          <p class="date">2026年10月30日</p>
+          <h3>青瓷工坊的第二次开片实验</h3>
+          <p>同一批釉料在不同窑位呈现出完全不同的开片密度。国精12区没有统一筛掉所谓“开片不均”的器物，而是把它们编号成一个小系列，标注窑位与烧成温度。</p>
+          <div class="news-foot">
+            <button class="link-btn" data-share="青瓷工坊开片实验手记">复制链接</button>
+            <button class="link-btn" data-share="青瓷工坊开片实验手记" data-share-mode="tip">分享给朋友</button>
+          </div>
+        </article>
+        <article class="news">
+          <p class="date">2026年10月18日</p>
+          <h3>会员回访：一只炖锅用到第三年是什么样</h3>
+          <p>回访里最常被提到的是锅底轻微的熏痕。国精12区在门店提供免费的养锅指导，并记录不同炉灶对锅体的影响，用来改进下一批次的厚薄分布。</p>
+          <div class="news-foot">
+            <button class="link-btn" data-share="会员炖锅回访记录">复制链接</button>
+            <button class="link-btn" data-share="会员炖锅回访记录" data-share-mode="tip">分享给朋友</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stores" class="alt reveal" aria-labelledby="storesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">Stores</p>
+        <h2 id="storesTitle">国精12区线下门店与体验点</h2>
+        <p>门店不是仓库的前台。每一家都留有试泡台或试用台，允许你坐一会儿，把东西摸清楚再决定。</p>
+      </div>
+      <div class="store-grid">
+        <article class="store">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="国精12区杭州湖滨体验店入口，橱窗内陈列当季茶饮与器物" width="800" height="450" loading="lazy" decoding="async">
+          <h3>杭州 · 湖滨体验店</h3>
+          <ul>
+            <li><b>地址</b>上城区湖滨步行街东侧</li>
+            <li><b>特色</b>茶饮试泡台、文房书写区</li>
+            <li><b>时间</b>10:00 — 21:30</li>
+          </ul>
+        </article>
+        <article class="store">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="国精12区成都宽窄店内部，木质展架与手作陶器陈列" width="800" height="450" loading="lazy" decoding="async">
+          <h3>成都 · 宽窄店</h3>
+          <ul>
+            <li><b>地址</b>青羊区长顺街口内巷</li>
+            <li><b>特色</b>陶器试用、香氛体验</li>
+            <li><b>时间</b>10:30 — 22:00</li>
+          </ul>
+        </article>
+        <article class="store">
+          <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=80" alt="国精12区广州天河南店，货架上摆放厨房木器与织物" width="800" height="450" loading="lazy" decoding="async">
+          <h3>广州 · 天河南店</h3>
+          <ul>
+            <li><b>地址</b>天河区体育东横街</li>
+            <li><b>特色</b>厨房器物试用、旧物修补</li>
+            <li><b>时间</b>11:00 — 21:00</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">FAQ</p>
+        <h2 id="faqTitle">关于国精12区的常见问题</h2>
+        <p>把常被问到的问题集中在这里。点击问题展开答案，也可以在门店直接询问同事。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精12区的“12区”具体是哪十二个地方？ <span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">包括武夷、安溪、建水、龙泉、德化、景德镇、宜兴、永康等茶与器物产区，以及若干配套的包装与手工纸片区。每个片区的合作年限、主要品类与买手信息，都在门店的片区地图上标出。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何验证国精12区包装上的溯源编码？ <span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">扫描包装内侧的编码，可查看批次、产地、检验记录与入库日期。门店购买的商品，小票上会同时打印该编码；线上订单则在订单详情页显示同一组信息，两边记录是同一份数据。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">器物的配件坏了能否单独补配？ <span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。杯盖、滤网、锅盖旋钮、香插等常见配件在门店常备，凭编码即可确认型号。部分手作器物因窑变差异会有轻微色差，补配时会提前说明，避免收到后产生误解。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员有哪些实际权益？ <span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">会员可优先参加门店的试泡与器物试用活动，获得新品的小样试饮，以及每年两次的免费养锅、养木指导。会员积分不设过期陷阱，按自然年结算并保留余额。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有些系列会长期显示缺货？ <span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a">因为国精12区按季节收货，不提前大量囤积。茶饮要等第二年采摘，陶器要等窑位排期。缺货时页面会标注预计回归时间，也可以留邮箱等待通知。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把国精12区放进你的日常清单</h2>
+          <p>订阅本季新品通知，或在会员入口完成登记。你会先收到小样试饮的邀请，再决定要不要把哪一件带回家。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="joinBtn2">加入会员</button>
+          <a class="btn btn-ghost" href="#series">先看看本季精选</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-brand"><span class="brand-mark" aria-hidden="true">国</span> 国精12区</p>
+      <p>国精12区以片区直采、一物一码与门店体验，提供茶饮、文房、厨房与家居方向的日常精品。我们相信好东西要经得起第二次拿起。</p>
+    </div>
+    <div>
+      <h3>关于国精12区</h3>
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#standards">甄选标准</a></li>
+        <li><a href="#story">工艺溯源</a></li>
+        <li><a href="#journal">品牌手记</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>选购与服务</h3>
+      <ul>
+        <li><a href="#series">本季精选系列</a></li>
+        <li><a href="#stores">线下门店</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与登记</h3>
+      <ul>
+        <li>客服热线 400-012-1200</li>
+        <li>工作日 9:30 — 18:30</li>
+        <li>杭州 · 湖滨体验店接待</li>
+        <li><a href="mailto:hello@guojing12qu.example">hello@guojing12qu.example</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 国精12区 · 品牌官方网站</span>
+    <span>站点内容为品牌展示用途，选购前请以门店与官方渠道信息为准。</span>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.innerHTML = '<span aria-hidden="true">' + (open ? '✕' : '☰') + '</span> ' + (open ? '收起' : '导航');
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth < 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.innerHTML = '<span aria-hidden="true">☰</span> 导航';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var filters = document.getElementById('filters');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var qVal = (document.getElementById('q') && document.getElementById('q').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var textOk = !qVal || (card.dataset.name || '').toLowerCase().indexOf(qVal) > -1
+                   || card.textContent.toLowerCase().indexOf(qVal) > -1;
+      var show = catOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (emptyState) emptyState.hidden = visible !== 0;
+  }
+
+  if (filters){
+    filters.addEventListener('click', function(e){
+      var btn = e.target.closest('.chip');
+      if (!btn) return;
+      Array.prototype.forEach.call(filters.querySelectorAll('.chip'), function(c){
+        c.setAttribute('aria-pressed', c === btn ? 'true' : 'false');
+      });
+      activeFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  }
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var qInput = document.getElementById('q');
+  if (searchForm && qInput){
+    searchForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      applyFilter();
+      var visible = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(visible ? '为你找到 ' + visible + ' 个相关国精12区系列' : '暂未找到匹配内容，换个关键词试试');
+      var target = document.getElementById('series');
+      if (target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+    qInput.addEventListener('input', function(){
+      if (qInput.value === '') applyFilter();
+    });
+  }
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.act.like');
+    if (like){
+      var on = like.getAttribute('aria-pressed') !== 'true';
+      var base = parseInt(like.dataset.count, 10) || 0;
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      like.classList.toggle('on', on);
+      like.innerHTML = (on ? '♥' : '♡') + ' <span>' + (on ? base + 1 : base) + '</span>';
+      showToast(on ? '已为这件国精12区好物点赞' : '已取消点赞');
+      return;
+    }
+    var fav = e.target.closest('.act.fav');
+    if (fav){
+      var favOn = fav.getAttribute('aria-pressed') !== 'true';
+      fav.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      fav.classList.toggle('on', favOn);
+      fav.textContent = favOn ? '★ 已收藏' : '☆ 收藏';
+      showToast(favOn ? '已加入你的收藏清单' : '已从收藏中移除');
+      return;
+    }
+  });
+
+  /* 复制链接 / 分享提示 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-share]');
+    if (!btn) return;
+    var title = btn.dataset.share || '国精12区';
+    var mode = btn.dataset.shareMode || 'copy';
+    if (mode === 'tip'){
+      showToast('已生成分享提示，可把《' + title + '》转给朋友');
+      return;
+    }
+    var text = '《' + title + '》— 国精12区 ' + window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制未成功，可手动分享当前页面');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，可手动分享');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  if (faqList){
+    faqList.addEventListener('click', function(e){
+      var q = e.target.closest('.faq-q');
+      if (!q) return;
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      Array.prototype.forEach.call(faqList.querySelectorAll('.faq-q'), function(other){
+        if (other !== q && other.getAttribute('aria-expanded') === 'true'){
+          other.setAttribute('aria-expanded','false');
+          other.parentElement.querySelector('.faq-a').classList.remove('show');
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      ans.classList.toggle('show', !expanded);
+    });
+  }
+
+  /* 会员入口 */
+  function joinMember(){
+    showToast('会员登记入口已开启，可在门店或官方渠道完成登记');
+  }
+  var joinBtn = document.getElementById('joinBtn');
+  var joinBtn2 = document.getElementById('joinBtn2');
+  if (joinBtn) joinBtn.addEventListener('click', joinMember);
+  if (joinBtn2) joinBtn2.addEventListener('click', joinMember);
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if (!topBtn) return;
+    topBtn.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  if (topBtn){
+    topBtn.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 滚动显现 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.08});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+  </html>
